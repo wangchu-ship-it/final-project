@@ -40,24 +40,24 @@ const RECENT_TRANSACTIONS = [
 
 export default function Home() {
   return (
-    <div className="flex flex-1 flex-col gap-8 p-6">
+    <div className="flex flex-1 flex-col gap-4 p-6">
       {/* Total balance + actions */}
       <section className="space-y-4">
         <h2 className="text-sm font-medium text-muted-foreground">Total balance</h2>
         <p className="text-3xl font-bold tracking-tight">1.00 EUR</p>
         <div className="flex flex-wrap gap-2">
-          <Button variant="secondary" size="sm">
+          <Button variant="default" size="lg">
             Send money
           </Button>
-          <Button size="xs" className="bg-primary text-primary-foreground hover:bg-primary/90">
+          <Button size="xs" variant="secondary" className="bg-green-100 text-green-900 hover:bg-green-100/90">
             Add money
           </Button>
           <DropdownMenu>
             <DropdownMenuTrigger asChild>
-              <Button size="sm" variant="outline" className="gap-1">
+              <Button size="sm" variant="secondary" className="gap-1">
                 Request
-                <ChevronDown className="size-4" />
-              </Button>
+            
+             </Button>
             </DropdownMenuTrigger>
             <DropdownMenuContent align="start">
               <DropdownMenuItem>Request from bank account</DropdownMenuItem>
