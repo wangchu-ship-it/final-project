@@ -84,7 +84,7 @@
   --grey-600: #6C757D;
   --grey-700: #495057;
   --grey-800: #343A40;
-  --grey-900: #212529;
+  --grey-900: #151516;
 
   /* Brand green primitives (only the shades in use) */
   --green-100: #D6F9CE;
@@ -134,8 +134,8 @@
   --popover-foreground: var(--grey-100);
   --primary: var(--grey-200);
   --primary-foreground: var(--grey-900);
-  --secondary: var(--grey-700);
-  --secondary-foreground: var(--grey-100);
+  --secondary: var(--green-900);
+  --secondary-foreground: var(--green-500);
   --muted: var(--grey-700);
   --muted-foreground: var(--grey-500);
   --accent: var(--grey-700);
